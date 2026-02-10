@@ -1,0 +1,1 @@
+Using publically available Zepto data to conduct exploratory data analysis and cleaning. Also using complex SQL queries to answer critical business-oriented questions, regarding products and their categories and overall pricing.
